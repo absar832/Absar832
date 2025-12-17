@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+</head>
+<body>
+<p>আমরা নিজের হিসাব </p>
+<h3>Data Entry</h3>
+<input id="name" placeholder="নাম"><br><br>
+<input id="mobile" placeholder="মোবাইল"><br><br>
+<input id="amount" placeholder="পিন কোড"><br><br>
+
+<button onclick="send()">Submit</button>
+<p id="msg"></p>
+
+<script>
+function send(){
+  fetch("https://script.google.com/macros/s/AKfycbzkM1NxEc5UwcARCCA8cq7FIhH6ZhGEOJS73eugwnEeaNo_U4TCOz3uOzJa9-JVJUn8/exec", {
+    method: "POST",
+    body: JSON.stringify({
+      name: document.getElementById("name").value,
+      mobile: document.getElementById("mobile").value,
+      amount: document.getElementById("amount").value
+    })
+  })
+  .then(r => r.text())
+  .then(t => document.getElementById("msg").innerText = t);
+}
+</script>
+
+<!DOCTYPE html>
+<html>
+<head>
+    <style>
+        .geek1 {
+            font-size: 24px;
+            font-weight: bold;
+            color: white;
+        }
+        .geek2 {
+            font-size: 16px;
+            color: yellow;
+        }
+    </style>
+</head>
+<body>
+
+<div class="main">
+    <marquee class="marq" bgcolor="green" direction="left">
+        <div class="geek1">wechat</div>
+        <div class="geek2">wechat antry form মোবাইল নাং ০১৮৫০৮৮৭১৫৩</div>
+    </marquee>
+</div>
+
+<img src="24.jpg" alt="Girl in a jacket" width="500" height="600">
+<h1>গুগল</h1>
+
+<p><a href="https://www.google.com/">꧁•Google࿐✿</a></p>
+<a href="http://localhost:8160/primary:আবচার/New.html">
+    <button>Google</button>
+</a>
+<iframe
+  src="https://docs.google.com/spreadsheets/d/e/2PACX-1vR8_NOu_UEI2KBybJwxkpB3FAZmOVLViwuAKRaLWWYchG97_WjzTYKikCpNLQLFk9Vytp5AnbyxaA1t/pubhtml"
+  style="width:100%; height:80vh; border:none;">
+</iframe>
+
+<iframe 
+  src="https://docs.google.com/spreadsheets/d/e/2PACX-1vTZ4TFV3OcBePxzVDgoZsh0b_GTN2EWNGXHnzdqr4La_WtMOjsSa2So08yKXTjVlK24ndPI5jUjIF4O/pubhtml"
+  width="100%"
+  height="600"
+  frameborder="0">
+</iframe>
+
+
+
+</body>
+</html>
+
+
+
+
+</body>
+</html>
